@@ -1,0 +1,1 @@
+## If you have any problems. Go to the 'Issues' tab and submit a bug or small fix you want me to fix.
